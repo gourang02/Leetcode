@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0435-non-overlapping-intervals](https://github.com/gourang02/Leetcode/tree/master/0435-non-overlapping-intervals) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/gourang02/Leetcode/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
 | [0455-assign-cookies](https://github.com/gourang02/Leetcode/tree/master/0455-assign-cookies) |
+| [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Merge Sort
 |  |
 | ------- |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/gourang02/Leetcode/tree/master/0942-di-string-match) |
 | [0997-find-the-town-judge](https://github.com/gourang02/Leetcode/tree/master/0997-find-the-town-judge) |
 | [2104-sum-of-subarray-ranges](https://github.com/gourang02/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
@@ -149,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/gourang02/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/gourang02/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0997-find-the-town-judge](https://github.com/gourang02/Leetcode/tree/master/0997-find-the-town-judge) |
+| [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0735-asteroid-collision](https://github.com/gourang02/Leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/gourang02/Leetcode/tree/master/0844-backspace-string-compare) |
 | [2211-count-collisions-on-a-road](https://github.com/gourang02/Leetcode/tree/master/2211-count-collisions-on-a-road) |
+| [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Breadth-First Search
 |  |
 | ------- |
