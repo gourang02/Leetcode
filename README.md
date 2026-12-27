@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1137-n-th-tribonacci-number](https://github.com/gourang02/Leetcode/tree/master/1137-n-th-tribonacci-number) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/gourang02/Leetcode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1922-count-good-numbers](https://github.com/gourang02/Leetcode/tree/master/1922-count-good-numbers) |
+| [3894-traffic-signal-color](https://github.com/gourang02/Leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -103,6 +104,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/gourang02/Leetcode/tree/master/0942-di-string-match) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/gourang02/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2211-count-collisions-on-a-road](https://github.com/gourang02/Leetcode/tree/master/2211-count-collisions-on-a-road) |
+| [3894-traffic-signal-color](https://github.com/gourang02/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -190,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0844-backspace-string-compare](https://github.com/gourang02/Leetcode/tree/master/0844-backspace-string-compare) |
 | [2211-count-collisions-on-a-road](https://github.com/gourang02/Leetcode/tree/master/2211-count-collisions-on-a-road) |
 | [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/gourang02/Leetcode/tree/master/3894-traffic-signal-color) |
 ## Breadth-First Search
 |  |
 | ------- |
