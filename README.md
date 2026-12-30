@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0402-remove-k-digits](https://github.com/gourang02/Leetcode/tree/master/0402-remove-k-digits) |
 | [0844-backspace-string-compare](https://github.com/gourang02/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0942-di-string-match](https://github.com/gourang02/Leetcode/tree/master/0942-di-string-match) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gourang02/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/gourang02/Leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2211-count-collisions-on-a-road](https://github.com/gourang02/Leetcode/tree/master/2211-count-collisions-on-a-road) |
 | [3894-traffic-signal-color](https://github.com/gourang02/Leetcode/tree/master/3894-traffic-signal-color) |
@@ -150,6 +151,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/gourang02/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
 | [0942-di-string-match](https://github.com/gourang02/Leetcode/tree/master/0942-di-string-match) |
 | [0997-find-the-town-judge](https://github.com/gourang02/Leetcode/tree/master/0997-find-the-town-judge) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gourang02/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/gourang02/Leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -161,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/gourang02/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/gourang02/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0997-find-the-town-judge](https://github.com/gourang02/Leetcode/tree/master/0997-find-the-town-judge) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gourang02/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/gourang02/Leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
@@ -302,4 +305,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/gourang02/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/gourang02/Leetcode/tree/master/0239-sliding-window-maximum) |
+## Counting
+|  |
+| ------- |
+| [2053-kth-distinct-string-in-an-array](https://github.com/gourang02/Leetcode/tree/master/2053-kth-distinct-string-in-an-array) |
 <!---LeetCode Topics End-->
